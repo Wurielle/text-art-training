@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 06 — Live Webcam Video</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      margin: 40px;
+    }
+    h1 { color: #fff; }
+    canvas, video { display: none; }
+    #output {
+      font-family: monospace;
+      font-size: 8px;
+      line-height: 8px;
+      background: #000;
+      color: #0f0;
+      padding: 10px;
+      overflow: auto;
+      white-space: pre;
+    }
+    a { color: #64ffda; }
+  </style>
+</head>
+<body>
+  <h1>Exercise 06 — Live Webcam Video</h1>
+  <p>Render your webcam feed as real-time ASCII art.</p>
+  <p><a href="/">← Back to exercises</a></p>
+
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+  <pre id="output">Requesting camera access...</pre>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

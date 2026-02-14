@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 02 — Basic ASCII Mapping</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      margin: 40px;
+    }
+    h1 { color: #fff; }
+    canvas { display: none; }
+    #output {
+      font-family: monospace;
+      font-size: 6px;
+      line-height: 6px;
+      letter-spacing: 1px;
+      background: #000;
+      color: #fff;
+      padding: 10px;
+      overflow: auto;
+      white-space: pre;
+    }
+    a { color: #64ffda; }
+  </style>
+</head>
+<body>
+  <h1>Exercise 02 — Basic ASCII Mapping</h1>
+  <p>Map pixel brightness to characters and render the image as text.</p>
+  <p><a href="/">← Back to exercises</a></p>
+
+  <canvas id="canvas"></canvas>
+  <pre id="output">Loading image...</pre>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

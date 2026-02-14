@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Art Training</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 640px;
+      margin: 60px auto;
+      padding: 0 20px;
+      color: #e0e0e0;
+      background: #1a1a2e;
+    }
+    h1 { color: #fff; }
+    ol { padding-left: 20px; }
+    li { margin: 12px 0; }
+    a {
+      color: #64ffda;
+      text-decoration: none;
+      font-size: 1.1em;
+    }
+    a:hover { text-decoration: underline; }
+    .desc { color: #999; font-size: 0.9em; display: block; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Text Art Training</h1>
+  <p>Learn to convert images to ASCII art, step by step.</p>
+  <ol>
+    <li>
+      <a href="/exercises/01-grayscale/">Grayscale Basics</a>
+      <span class="desc">Load an image, read pixels, compute brightness</span>
+    </li>
+    <li>
+      <a href="/exercises/02-basic-ascii/">Basic ASCII Mapping</a>
+      <span class="desc">Map brightness to characters, render as text</span>
+    </li>
+    <li>
+      <a href="/exercises/03-resolution/">Resolution &amp; Sampling</a>
+      <span class="desc">Downsample the image, control output size</span>
+    </li>
+    <li>
+      <a href="/exercises/04-custom-ramps/">Custom Character Ramps</a>
+      <span class="desc">Swap character sets, explore density effects</span>
+    </li>
+    <li>
+      <a href="/exercises/05-color-ascii/">Color ASCII</a>
+      <span class="desc">Preserve original pixel colors in the output</span>
+    </li>
+    <li>
+      <a href="/exercises/06-live-video/">Live Webcam Video</a>
+      <span class="desc">Real-time ASCII rendering from your webcam</span>
+    </li>
+  </ol>
+</body>
+</html>
